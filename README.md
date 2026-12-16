@@ -1,15 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Maik Demuth – TYPO3, TYPO3 Headless, Storyblok, Fullstack" src="assets/banner-light.svg" width="100%">
+  <img alt="Maik Demuth – TYPO3, TYPO3 Headless, Storyblok" src="assets/banner-light.svg" width="100%">
 </picture>
-
-Ich baue Websites und Werkzeuge mit TYPO3, PHP und eigenem SCSS – ohne Baukasten, mit Fokus auf Wartbarkeit und Barrierefreiheit.
-
-**[Portfolio](https://maikdemuth.de)** · **[TypoVigil](https://demuth.dev)**
-
-## Stack
-
-`TYPO3` `TYPO3 Headless` `Storyblok` `PHP` `Fluid` `SCSS` `Vite` `Docker` `DDEV` `MariaDB`
 
 ## Projekte
 
