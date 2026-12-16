@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-labelledby="t">
   <title id="t">Maik Demuth – TYPO3, TYPO3 Headless, Storyblok</title>
   <defs>
-    <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#2a7a6e"/><stop offset=".55" stop-color="#2a7a6e"/><stop offset="1" stop-color="#2a7a6e" stop-opacity="0"/></linearGradient>
+    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="194" x2="860" y1="0" y2="0"><stop offset="0" stop-color="#2a7a6e"/><stop offset=".55" stop-color="#2a7a6e"/><stop offset="1" stop-color="#2a7a6e" stop-opacity="0"/></linearGradient>
   </defs>
   <style>text{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
   <text x="40" y="70" font-size="60" font-weight="800" letter-spacing="-2" fill="#111111">Maik Demuth</text>
