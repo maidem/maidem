@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Maik Demuth – TYPO3, TYPO3 Headless, Storyblok" src="assets/banner-light.svg" width="100%">
+  <img alt="Maik Demuth – TYPO3, TYPO3 Headless, Storyblok" src="assets/banner-light.svg">
 </picture>
 
 ## Projekte

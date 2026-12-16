@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="130" viewBox="0 0 660 130" role="img" aria-labelledby="t">
   <title id="t">Maik Demuth – TYPO3, TYPO3 Headless, Storyblok</title>
   <defs>
-    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="194" x2="860" y1="0" y2="0"><stop offset="0" stop-color="#3fa393"/><stop offset=".55" stop-color="#3fa393"/><stop offset="1" stop-color="#3fa393" stop-opacity="0"/></linearGradient>
+    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="153" x2="620" y1="0" y2="0"><stop offset="0" stop-color="#3fa393"/><stop offset=".55" stop-color="#3fa393"/><stop offset="1" stop-color="#3fa393" stop-opacity="0"/></linearGradient>
   </defs>
   <style>text{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
-  <text x="40" y="70" font-size="60" font-weight="800" letter-spacing="-2" fill="#ededed">Maik Demuth</text>
+  <text x="0" y="56" font-size="60" font-weight="800" letter-spacing="-2" fill="#ededed">Maik Demuth</text>
   <g font-size="19" fill="#ededed">
-    <text x="40" y="113">TYPO3</text>
-    <text x="188" y="113">TYPO3 Headless</text>
-    <text x="410" y="113">Storyblok</text>
+    <text x="0" y="98">TYPO3</text>
+    <text x="148" y="98">TYPO3 Headless</text>
+    <text x="370" y="98">Storyblok</text>
   </g>
-  <path d="M46 132H194" stroke="#e8963f" stroke-width="3"/>
-  <path d="M194 132H860" stroke="url(#f)" stroke-width="3"/>
+  <path d="M6 117H153" stroke="#e8963f" stroke-width="3"/>
+  <path d="M153 117H620" stroke="url(#f)" stroke-width="3"/>
   <g fill="#121212" stroke="#ededed" stroke-width="2">
-    <circle cx="46" cy="132" r="5"/><circle cx="194" cy="132" r="5"/><circle cx="416" cy="132" r="5"/>
+    <circle cx="6" cy="117" r="5"/><circle cx="153" cy="117" r="5"/><circle cx="375" cy="117" r="5"/>
   </g>
 </svg>
