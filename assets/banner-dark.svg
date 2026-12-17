@@ -10,7 +10,7 @@
     <text x="148" y="98">TYPO3 Headless</text>
     <text x="370" y="98">Storyblok</text>
   </g>
-  <path d="M6 117H153" stroke="#e8963f" stroke-width="3"/>
+  <path d="M6 117H153" stroke="#6c9cf0" stroke-width="3"/>
   <path d="M153 117H620" stroke="url(#f)" stroke-width="3"/>
   <g fill="#121212" stroke="#ededed" stroke-width="2">
     <circle cx="6" cy="117" r="5"/><circle cx="153" cy="117" r="5"/><circle cx="375" cy="117" r="5"/>
