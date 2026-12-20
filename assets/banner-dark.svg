@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="130" viewBox="0 0 660 130" role="img" aria-labelledby="t">
   <title id="t">Maik Demuth – TYPO3, TYPO3 Headless, Storyblok</title>
   <defs>
-    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="153" x2="620" y1="0" y2="0"><stop offset="0" stop-color="#3fa393"/><stop offset=".55" stop-color="#3fa393"/><stop offset="1" stop-color="#3fa393" stop-opacity="0"/></linearGradient>
+    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="153" x2="620" y1="0" y2="0"><stop offset="0" stop-color="#6b9cf0"/><stop offset=".55" stop-color="#6b9cf0"/><stop offset="1" stop-color="#6b9cf0" stop-opacity="0"/></linearGradient>
   </defs>
   <style>text{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
   <text x="0" y="56" font-size="60" font-weight="800" letter-spacing="-2" fill="#ededed">Maik Demuth</text>
@@ -10,7 +10,7 @@
     <text x="148" y="98">TYPO3 Headless</text>
     <text x="370" y="98">Storyblok</text>
   </g>
-  <path d="M6 117H153" stroke="#6c9cf0" stroke-width="3"/>
+  <path d="M6 117H153" stroke="#3fa393" stroke-width="3"/>
   <path d="M153 117H620" stroke="url(#f)" stroke-width="3"/>
   <g fill="#121212" stroke="#ededed" stroke-width="2">
     <circle cx="6" cy="117" r="5"/><circle cx="153" cy="117" r="5"/><circle cx="375" cy="117" r="5"/>
