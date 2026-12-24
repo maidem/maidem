@@ -1,6 +1,3 @@
 <a href="https://maikdemuth.de">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=8">
-    <img alt="Maik Demuth – TYPO3, TYPO3 Headless, Storyblok" src="assets/banner-light.svg?v=8">
-  </picture>
+  <img alt="Maik Demuth – Pixelgenau im Frontend, durchdacht im Backend. TYPO3, TYPO3 Headless, Storyblok" src="assets/banner.svg">
 </a>
